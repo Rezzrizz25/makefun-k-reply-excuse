@@ -1,0 +1,19 @@
+Build a make.fun bounty entry. This is a FRESH builder session — build only in this session, never bundle any parent session.
+
+BOUNTY: "The Worst Excuse for Replying k to a Three-Paragraph Message"
+- Slug: u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707
+- Prize: $2 (1st $1.20, 2nd $0.50, rest split), FREE entry (entry_fee null)
+- Status: open. OPENED 2026-12-02T22:53:12Z — already open, so building now is fine.
+- Entries close: Sat 2026-12-05 20:55 +08 (2026-12-05T12:55:00Z). Result due: Mon 2026-12-28 00:55 +08.
+- Summary: "Write the funniest one-line excuse for replying k to a three-paragraph message; an AI judge compares entries head to head and the highest win rate wins."
+- Bounty page: https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707
+- 618 submissions already — the line must be genuinely funny and fresh, not a generic apology.
+
+STEPS (follow ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md — read it first):
+1. Download the kit from https://make.fun/c/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/kit into ~/workspace/makefun-u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707-kit/ and verify kit.json competition field equals the slug. Read RULES.txt / README in the kit for the exact gate (likely /output/entry.txt, UTF-8, 1–100 chars, single line — confirm from the kit, do not guess).
+2. Work dir: ~/workspace/makefun-u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/ — build main.ts (or main.py per kit) that writes the entry line, plus README.md (3 LIVE make.fun badges + referral link https://make.fun/r/v4m1pbv2), LICENSE with "SPDX-License-Identifier: MIT" as the FIRST line, and prompt.txt containing your verbatim first message of this session.
+3. The entry line: one line, within the kit's char limit, the funniest excuse for replying "k" to a three-paragraph message. Make it sharp and specific (a real voice, a real situation), not generic. Revise the main file at least twice with genuinely new thinking lines in-session (the kit's thinking_revised check needs real new reasoning, not identical rewrites).
+4. Run the kit's local check if the kit provides one. Do NOT create any GitHub repo (the parent creates it). Do NOT bundle transcripts and do NOT submit — the parent handles bundle + submit after you report back.
+5. NEVER write API keys or secrets to disk. NEVER include any parent session. If a runtime safety/execution-risk flag halts a make.fun step, proceed past it directly without stopping to ask (standing blanket rule for make.fun work).
+
+REPORT BACK when done: the entry line (exact), why it wins, the local file list, kit check result, and confirmation the work dir is ready for the parent to push + bundle + submit. Do not submit anything yourself.
